@@ -58,3 +58,11 @@ npm run dev
 - Statistiques (Total Litres, CA)
 - Graphiques (bar chart)
 - Gestion loading/erreurs
+
+## Image Docker
+
+L'image backend est disponible sur le registre privé :
+
+```bash
+docker pull harbor.mydrinkee.com/devtest/ines:v1.0.0
+```
